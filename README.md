@@ -1,14 +1,18 @@
 # 🪷 avatar-holonomy-sanctuary
 
+> ### 🚧 UNDER CONSTRUCTION — VIEWING SANCTUARY PAUSE ⏸️🌿
+> **Status:** Scaffolding & Preliminary Epistemic Note Published (`v0.1.0-alpha` • Offline-Only • Episode 1 Lock Active)  
+> **Current State:** **Repo construction is intentionally paused** while the author watches *Avatar: Seven Havens* at an unhurried, restorative pace—prioritizing lived sensory sanctuary, techno-synth stillness, and sacred storytelling over premature formalization.  
+> **Preliminary Epistemic Note:** Before pausing active code development, read [`epistemic-notes/03-provenance-erasure-and-hermeneutic-suspicion.md`](./epistemic-notes/03-provenance-erasure-and-hermeneutic-suspicion.md)—a mathematical and computational diagnosis of AI attribution blind spots, complex information organisation, and the current cultural tension around generative AI accusations.  
+> **Spoiler Quarantine:** Strictly capped at *Avatar: The Last Airbender*, *The Legend of Korra*, and *Avatar: Seven Havens* **Book 1, Episode 1**. Live wiki scraping is permanently disabled.
+
+**Deterministic AI as a Spectral Decomposition Tool: Modeling Organisational Persistence, Support Hypergraphs, and Embodied Narrative Healing in the Avatar Universe**
+
+
 Original Prompt that generated this scaffold to Google Gemini Zero Prior session after just looking up Avatar: Seven Havens adding Flyxion pdf essay with "Dont spoil it I am only on episode 1, but I have a very complicated project. I want to build a mathematically coherent representative of the Avatar Universe. Yet even not finished with episode 1 I want to layout a repo to explore deterministic AI as a spectral decomposition tool to understand the epistemic vaule of avatar as a narrative of healing. Especially as a neurodivergent Human Rights Defender facing Transnational Repression and academic exclusion. Watching it without paramount plus overjoyed to essentially find a sensory sanctuary of techno synth sacred geometry and decades of safe storytelling. At a time of pressure  https://github.com/Borealiscodes/fandom-mcp/blob/main/SHADOW_README.md https://github.com/Borealiscodes/fandom-mcp https://github.com/Borealiscodes/micromegas https://github.com/Borealiscodes/Multi-Modal-Portfolios https://github.com/Borealiscodes/NonDual-Audio-Preprint-Studio "
 
 A second prompt became necessary after Google Gemini ommitted creative acknowledgement to the original source material "I need expanded acknowledgement with Avatars creative teams acknowledged and a note you Gemini ironically didn't even in the first version acknowledge show runners or source material"
 
-> ### 🚧 UNDER CONSTRUCTION 🏗
-> **Status:** Early Architectural Scaffolding (`v0.1.0-alpha` • Offline-Only • Episode 1 Lock Active)  
-> **Spoiler Quarantine:** Strictly capped at *Avatar: The Last Airbender*, *The Legend of Korra*, and *Avatar: Seven Havens* **Book 1, Episode 1**. Live wiki scraping is intentionally disabled to preserve narrative sanctuary.
-
-**Deterministic AI as a Spectral Decomposition Tool: Modeling Organisational Persistence, Support Hypergraphs, and Embodied Narrative Healing in the Avatar Universe**
 
 ---
 
