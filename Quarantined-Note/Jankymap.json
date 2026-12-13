@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "haven": "Ellora",
+    "max_episode": "S01E04",
+    "spoiler_lock": true,
+    "custody": "Human-observed ground truth only; zero AI wiki extraction.",
+    "provenance": {
+      "creative_source": "Avatar Studios / Nickelodeon (DiMartino, Konietzko, Sethi, Spaulding)",
+      "mathematical_lineage": "Flyxion (2026), The Preservation of Heterogeneity (§11 Spatial Arrangement)",
+      "software_lineage": "Borealiscodes (ndh-game-dev-kit & avatar-holonomy-sanctuary)"
+    }
+  },
+  "landmarks": [
+    {
+      "id": "landmark_01",
+      "name": "",
+      "episode_observed": "S01E01 | S01E02 | S01E03 | S01E04",
+      "cardinal_bearing_from_center": "N | NE | E | SE | S | SW | W | NW | CENTER",
+      "elevation_or_tier": "",
+      "statutory_function": "",
+      "oral_or_covert_significance": "",
+      "viewer_notes": ""
+    }
+  ],
+  "connections": [
+    {
+      "from_id": "landmark_01",
+      "to_id": "landmark_02",
+      "connection_type": "physical_gate | wall_patrol | archival_link | oral_custody",
+      "accessible_under_law_47": true
+    }
+  ]
+}
