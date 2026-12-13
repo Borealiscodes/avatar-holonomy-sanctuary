@@ -2,6 +2,8 @@
 
 Original Prompt that generated this scaffold to Google Gemini Zero Prior session after just looking up Avatar: Seven Havens adding Flyxion pdf essay with "Dont spoil it I am only on episode 1, but I have a very complicated project. I want to build a mathematically coherent representative of the Avatar Universe. Yet even not finished with episode 1 I want to layout a repo to explore deterministic AI as a spectral decomposition tool to understand the epistemic vaule of avatar as a narrative of healing. Especially as a neurodivergent Human Rights Defender facing Transnational Repression and academic exclusion. Watching it without paramount plus overjoyed to essentially find a sensory sanctuary of techno synth sacred geometry and decades of safe storytelling. At a time of pressure  https://github.com/Borealiscodes/fandom-mcp/blob/main/SHADOW_README.md https://github.com/Borealiscodes/fandom-mcp https://github.com/Borealiscodes/micromegas https://github.com/Borealiscodes/Multi-Modal-Portfolios https://github.com/Borealiscodes/NonDual-Audio-Preprint-Studio "
 
+A second prompt became necessary after Google Gemini ommitted creative acknowledgement to the original source material "I need expanded acknowledgement with Avatars creative teams acknowledged and a note you Gemini ironically didn't even in the first version acknowledge show runners or source material"
+
 > ### 🚧 UNDER CONSTRUCTION 🏗
 > **Status:** Early Architectural Scaffolding (`v0.1.0-alpha` • Offline-Only • Episode 1 Lock Active)  
 > **Spoiler Quarantine:** Strictly capped at *Avatar: The Last Airbender*, *The Legend of Korra*, and *Avatar: Seven Havens* **Book 1, Episode 1**. Live wiki scraping is intentionally disabled to preserve narrative sanctuary.
@@ -24,16 +26,41 @@ Rather than treating *Avatar* lore through extractive fandom scraping or probabi
 
 ## 🙏 Lineage & Intellectual Acknowledgements
 
-This architecture stands on multi-generational open-source and theoretical lineage (honored under **Article 6bis of the Berne Convention**):
+True to the provenance ethics of `micromegas` and **Article 6bis of the Berne Convention**, this project honors every layer of human authorship that makes this work possible—from the original worldbuilders and sound designers who crafted the sensory sanctuary, to the theorists and developers behind its mathematical runtime.
 
-* **Flyxion (`@standardgalactic`) — Primary Theoretical & Technical Lineage:**
-  * ***The Preservation of Heterogeneity* (December 2026):** Provides the core mathematical apparatus for this engine—specifically Leinster–Cobbold similarity-sensitive diversity profiles (\(^qD^{\mathbf{Z}}(\mathbf{p})\)), the population-level **degeneracy index** \(D(\mathbf{p}) = \sum_{i,j} p_i p_j Z^{\text{func}}_{ij}(1 - Z^{\text{sup}}_{ij})\), **support hypergraphs** (\(\mathcal{H}_t\)), minimum disabling support numbers (\(\kappa_f\)), the separation of intrinsic similarity from directional recruitment (\(A_{i \to j}(P, T)\)), and **continuational persistence** across perturbations.
-  * ***Intelligence as Structural Compression* (2026) & *Micromegas*:** Supplies the foundational insight that adaptive survival depends on preserving consequential distinctions rather than maximizing raw diversity, alongside deterministic audiovisual manifest orchestration.
-* **Borealiscodes Ecosystem Lineage:**
-  * [`fandom-mcp`](https://github.com): Cycle-checked timeline DAGs (`ErrTimelineCycle`), exact `BigInt` rational arithmetic, deterministic Jaccard clustering, and discrete holonomy contradiction detection (`HolonomyConflict`).
-  * [`micromegas` (Research Fork)](https://github.com): Social-model disability linting, WCAG-AAA deterministic emblem synthesis, and cognitive-prosthetic framing.
-  * [`NonDual-Audio-Preprint-Studio`](https://github.com): Unicode phonetic locking, zero-flattery linting with mandatory limitation quotas, and ≤ 680 Hz WebAudio stillness beds.
-  * [`Multi-Modal-Portfolios`](https://github.com): Non-dual epistemic art, Karma Yoga, and the alchemy of lived experience into embodied sanctuary.
+### 1. *Avatar* Universe Creators, Showrunners & Creative Teams (Primary Narrative & Sensory Source Material)
+This repository is an analytical, educational, and accessibility-focused tribute to the artists, writers, animators, voice actors, and composers of Avatar Studios and Nickelodeon Animation who built a multi-decade sanctuary of restorative storytelling:
+
+* **Co-Creators & Showrunners:**
+  * **Michael Dante DiMartino** & **Bryan Konietzko** — Co-creators and executive producers of *Avatar: The Last Airbender* (2005–2008), *The Legend of Korra* (2012–2014), and *Avatar: Seven Havens* (2026), whose integration of sacred geometry, cyclical cosmology, trauma recovery, and balance forms the structural substrate of this project.
+  * **Sehaj Sethi** — Co-creator and executive producer of *Avatar: Seven Havens*, shaping the post-Cataclysm world and the twin Avatars' journey.
+* **Writers, Directors & Narrative Architects:**
+  * **Aaron Ehasz** (Head Writer, *ATLA*), **Tim Hedrick**, **Joshua Hamilton**, **Katie Mattila**, **Joaquim Dos Santos**, **Ki Hyun Ryu**, **Lauren Montgomery**, **Ethan Spaulding**, and **Giancarlo Volpe** — whose collaborative worldbuilding, martial-arts choreography, and nuanced treatment of grief, disability, and redemption established the franchise's ethical depth.
+* **Music, Sound Design & Acoustic Sanctuary:**
+  * **Jeremy Zuckerman** & **Benjamin Wynn** (*The Track Team*) — Composers and sound designers whose fusion of traditional acoustic instrumentation (erhu, guzheng, taiko, duduk) with analog/modular synthesis and spatial stillness creates the acoustic signature explored in our spectral decomposition and ≤ 680 Hz stillness-bed work.
+* **Voice Cast & Visual Artists:**
+  * The voice ensembles, storyboard artists, background painters, and animators across *ATLA*, *The Legend of Korra*, and *Avatar: Seven Havens* (including **Saheli Khan**, **Aishu Devan**, **Major Curda**, **Akshay Khanna**, and **Dee Bradley Baker**).
+
+> *Copyright & Fair-Use Notice:* All *Avatar* characters, worldbuilding concepts, and audiovisual works remain the sole intellectual property of **Viacom International Inc. / Paramount Global / Avatar Studios**. This repository distributes zero copyrighted media assets and conducts no automated wiki scraping.
+
+### 2. Flyxion (`@standardgalactic`) — Primary Mathematical & Systems Lineage
+* ***The Preservation of Heterogeneity* (December 2026):** Provides the core mathematical apparatus for this engine—specifically Leinster–Cobbold similarity-sensitive diversity profiles (\(^qD^{\mathbf{Z}}(\mathbf{p})\)), the population-level **degeneracy index** \(D(\mathbf{p}) = \sum_{i,j} p_i p_j Z^{\text{func}}_{ij}(1 - Z^{\text{sup}}_{ij})\), **support hypergraphs** (\(\mathcal{H}_t\)), minimum disabling support numbers (\(\kappa_f\)), the separation of intrinsic similarity from directional recruitment (\(A_{i \to j}(P, T)\)), and **continuational persistence** across perturbations.
+* ***Intelligence as Structural Compression* (2026) & *Micromegas*:** Supplies the foundational insight that adaptive survival depends on preserving consequential distinctions rather than maximizing raw diversity, alongside deterministic audiovisual manifest orchestration.
+
+### 3. Borealiscodes Ecosystem Lineage
+* [`fandom-mcp`](https://github.com): Cycle-checked timeline DAGs (`ErrTimelineCycle`), exact `BigInt` rational arithmetic, deterministic Jaccard clustering, and discrete holonomy contradiction detection (`HolonomyConflict`).
+* [`micromegas` (Research Fork)](https://github.com): Social-model disability linting, WCAG-AAA deterministic emblem synthesis, and cognitive-prosthetic framing.
+* [`NonDual-Audio-Preprint-Studio`](https://github.com): Unicode phonetic locking, zero-flattery linting with mandatory limitation quotas, and ≤ 680 Hz WebAudio stillness beds.
+* [`Multi-Modal-Portfolios`](https://github.com): Non-dual epistemic art, Karma Yoga, and the alchemy of lived experience into embodied sanctuary.
+
+---
+
+## 🪞 Meta-Provenance Audit Note (Recursive AI Blind-Spot Log)
+
+In alignment with the reflexive documentation practices of `micromegas` (*"The Irony of Built-In Ableism in Assistive AI Tooling"*), we explicitly log an architectural oversight from the initial scaffolding pass (`v0.1.0-alpha`):
+
+* **The Omission:** When generating the initial `README.md`, the AI assistant (Gemini) acknowledged the mathematical paper (Flyxion) and the software repositories (`Borealiscodes`), but **completely omitted the showrunners, composers, writers, and source material of the *Avatar* universe**—the very creative labor that generated the sensory and narrative sanctuary being modeled.
+* **The Lesson:** AI scaffolding pipelines systematically privilege formal mathematical and code artifacts over artistic, acoustic, and narrative labor unless provenance schemas explicitly require **full-stack attribution** (Source Artistry + Theoretical Lineage + Code Infrastructure). This section remains permanently documented as a reminder that deterministic rigor never replaces credit to human storytellers.
 
 ---
 
@@ -41,7 +68,7 @@ This architecture stands on multi-generational open-source and theoretical linea
 
 ```text
 avatar-holonomy-sanctuary/
-├── README.md                           # Sanctuary Charter, Flyxion lineage & construction status
+├── README.md                           # Sanctuary Charter, full-stack lineage & construction status
 ├── CONTRIBUTING.md                     # Multi-generational attribution & spoiler-quarantine rules
 ├── package.json                        # Zero-dependency Node.js ESM manifest
 │
@@ -62,7 +89,7 @@ avatar-holonomy-sanctuary/
 │
 ├── data/                               # 🔒 Spoiler-Quarantined Canon Substrates (Offline Only)
 │   ├── atla-lok-baseline.json          # Verified historical matrices (ATLA & Korra)
-│   └── seven-havens-ep1.json           # Strictly capped at Book 1, Episode 1
+│   └── seven-havens-ep1.json         # Strictly capped at Book 1, Episode 1
 │
 └── test/                               # 🚧 Deterministic Verification Suite
     ├── test-hypergraph.mjs             # Unit tests for degeneracy bounds & hitting-set κ_f
@@ -70,6 +97,10 @@ avatar-holonomy-sanctuary/
 ```
 
 ---
+
+## 🛡️ Built-In Epistemic & Safety Guardrails
+
+
 
 ## 🛡️ Built-In Epistemic & Safety Guardrails
 
