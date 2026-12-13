@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "place": "Ellora",
+    "coordinate_system": "2D schematic grid (0,0 = Top-Left/NW; 1000,1000 = Bottom-Right/SE; 500,500 = City Center)",
+    "max_episode": "S01E04",
+    "spoiler_lock": true,
+    "custody": "Human-observed visual geography only."
+  },
+  "terrain_and_perimeters": [
+    {
+      "id": "outer_wall",
+      "feature_type": "wall | cliff | river | crater_rim | harshlands_border",
+      "shape": "polygon | circle | arc",
+      "points": [[500, 100], [850, 300], [850, 700], [500, 900], [150, 700], [150, 300]],
+      "notes": ""
+    }
+  ],
+  "gates_and_checkpoints": [
+    {
+      "id": "gate_01",
+      "name": "",
+      "x": 500,
+      "y": 900,
+      "opens_toward": "N | NE | E | SE | S | SW | W | NW",
+      "leads_to": "Harshlands | Inner District"
+    }
+  ],
+  "districts_and_landmarks": [
+    {
+      "id": "loc_01",
+      "name": "",
+      "category": "district | plaza | building | wall_tower | transit_hub",
+      "x": 500,
+      "y": 500,
+      "elevation_level": 1,
+      "episode_seen": "S01E01 | S01E02 | S01E03 | S01E04",
+      "visual_description": ""
+    }
+  ],
+  "roads_and_paths": [
+    {
+      "from_id": "gate_01",
+      "to_id": "loc_01",
+      "path_type": "main_road | staircase | bridge | wall_walkway | alley",
+      "waypoints": [[500, 900], [500, 700], [500, 500]]
+    }
+  ]
+}
