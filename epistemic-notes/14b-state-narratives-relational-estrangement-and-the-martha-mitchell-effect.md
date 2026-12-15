@@ -46,14 +46,18 @@ When the Martha Mitchell Effect propagates into a defender's own family or close
 
 ---
 
-## 3. Systems Formalization: Relational Severing Under Perturbation (Flyxion 2026)
+## 3. Systems Formalization: Relational Severing Under Perturbation (Archived Specimen)
 
-In *The Preservation of Heterogeneity* (§11 & §13), Flyxion provides an exact mathematical diagnosis of why shared history or biological kinship fails to guarantee support during a state-induced perturbation $P$:
+> ### 🪞 Epistemic & Ethical Framing Note (On Mathematizing Human Relationships)
+> While mathematical models can serve as a clarifying lens for understanding structural dynamics, reducing lived kinship and estrangement to equations inevitably **flattens emotional and interpersonal nuance into surface-level phenomena**. Ironically, that very surface-level abstraction preserves a protective layer of **personal privacy**—allowing complex relational wounds to be examined structurally without exposing intimate details. At the same time, the ethics of attaching human behavior, grief, and loyalty to formal equations remains deeply trying for the author. This section is therefore preserved strictly as an **LLM-generated analytical specimen**—neither fully endorsed as an adequate account of human relationships nor wholly condemned, but held open for critical reflection.
+
+In *The Preservation of Heterogeneity* (§11 & §13), Flyxion provides a formal structural diagnosis of why shared history or biological kinship fails to guarantee support during a state-induced perturbation $P$:
 
 $$\Omega_t = (\mu_t, Z_t, G_t, H_t, F_t), \qquad A_{i \to j}(P, T) \in [0, 1]$$
 
 * **Intrinsic Similarity ($\mathbf{Z}$) vs. Directional Recruitment ($A_{i \to j}(P, T)$):** Family members or longtime friends may share high baseline cultural or personal familiarity ($\mathbf{Z}_{ij}$ high), yet under a high-magnitude perturbation $P$ (criminalization, transnational repression, or state smear campaigns), the directional recruitment channel $A_{i \to j}(P, T)$ drops to **$0$**. Fear, social stigma, or cognitive dissonance blocks the relational pathway.
 * **Rebuilding Viable Continuations ($\text{Reach}^V_T(X)$):** When primary kinship supports become non-recruitable ($A_{i \to j}(P, T) = 0$), organisational persistence requires cultivating **degenerate supports** ($\mathbf{Z}^{\text{sup}}_{ij} \approx 0, \mathbf{Z}^{\text{func}}_{ij} \approx 1$)—independent human rights networks, legal witness records, artistic sanctuaries (*Rasa-Darśan* / *Karma Yoga*), and deterministic cognitive tools that remain intact regardless of family validation.
+
 
 ---
 
