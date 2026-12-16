@@ -53,5 +53,6 @@ Without a desktop DAW, we close the acoustic loop by pairing Python MIDI generat
 ## References
 
 * Dattorro, J. (1997). Effect design, part 1: Reverberator and other filters. *Journal of the Audio Engineering Society*, *45*(9), 660–684.
-* Hedling, B. S. (`Borealiscodes`). (2026). *ableton-mcp-server* (Research fork) & *Empirical acoustic audit (v0.5)* (`omnispherepop/Tinkering`) [Software & preprints]. GitHub. https://github.com
+* Hedling, B. S. (`Borealiscodes`). (2026). *Empirical acoustic audit (v0.5)* (`omnispherepop/Tinkering`) & *ableton-mcp-server* (Research fork) [Software & preprints]. GitHub (`Borealiscodes/ableton-mcp-server`).
 * Schroeder, M. R. (1962). Natural sounding artificial reverberation. *Journal of the Audio Engineering Society*, *10*(3), 219–223.
+* Worm, G. (`ntworm`). (2026). *ableton-mcp-server: Local MCP server for Ableton Live* (Version 0.8.1) [Computer software]. GitHub (`ntworm/ableton-mcp-server`).
