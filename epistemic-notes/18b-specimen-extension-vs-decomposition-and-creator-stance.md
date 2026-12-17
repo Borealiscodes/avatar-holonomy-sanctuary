@@ -7,8 +7,8 @@ lineage:
   - "SpindleHorse / A24 / Amazon MGM Creative Lineage (Vivienne Medrano, Sam Haft, Andrew Underberg, Jeremy Jordan)"
   - "Flyxion (@standardgalactic), The Preservation of Heterogeneity (Dec 2026)"
   - "Borealiscodes/avatar-holonomy-sanctuary (Notes 03 & 18–18b, 2026)"
-  - "Shametal Hazbin Hotel S2 \| Vox Populi Lucifer Part [EXTENDED]"
-  - "VinceBelaab Vox Populi (Lucifer's Part Extended) \| A.I. Concept Cover"
+  - "Shametal Hazbin Hotel S2 Vox Populi Lucifer Part [EXTENDED]"
+  - "VinceBelaab Vox Populi (Lucifer's Part Extended) A.I. Concept Cover"
 license: "MIT / Moral Rights Asserted under Berne Convention Art. 6bis"
 ---
 
